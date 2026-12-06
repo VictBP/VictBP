@@ -1,4 +1,8 @@
+<div align="center">
+  <img src="./Victoria_Datos.webp" width="100%" alt="Victoria - Database Development and Data Analytics">
+</div>
 
+<br>
 <div align="center">
 
 # Hi, I'm Victoria! 👋
