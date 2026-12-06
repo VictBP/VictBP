@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Victoria_Datos.webp" width="100%" alt="Victoria - Database Development and Data Analytics">
+  <img src="./banner.png" width="100%" alt="Victoria - Database Development and Data Analytics">
 </div>
 
 <br>
